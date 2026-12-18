@@ -1,0 +1,19 @@
+.team {
+  background-color: #f4f4fd;
+}
+
+.team-card {
+  background-color: #fff;
+}
+
+.team-card-content {
+  text-align: center;
+}
+
+.team-name {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+}
